@@ -1,0 +1,74 @@
+ @media only screen and (min-width: 769px) and (max-width: 1024px){
+    .textup{
+        top: -60px;
+        left: 35px;
+
+    }
+  
+        
+    }
+
+    @media only screen and (min-width: 427px) and (max-width: 768px){
+
+      .textup{
+        
+        top: -50px;
+        left: 25px;
+       
+
+    }
+  .test2{
+    padding-top: 160px;
+  
+  }
+
+    }
+
+
+    @media only screen and (min-width: 377px) and (max-width: 426px){
+
+
+  
+      .textup{
+        position: inherit;
+        top: 30px;
+        left: 5px;
+      
+
+    }
+  
+
+
+
+    }
+
+
+
+    @media only screen and (min-width: 321px) and (max-width: 376px){
+
+
+    .textup{
+        position: inherit;
+        top: 30px;
+        left: 5px;
+      
+
+    }
+
+
+
+    }
+
+
+    @media only screen and (min-width: 0px) and (max-width: 320px){
+
+     .textup{
+        position: inherit;
+        top: 30px;
+        left: 5px;
+      
+
+    }
+
+
+    }

@@ -1,0 +1,133 @@
+
+.icon2{
+background-color: chocolate;
+}
+
+
+.logo{
+    max-width: 150px;
+  
+  
+}
+.banner{
+   height: 700px; 
+}
+.img4{
+    max-width: 600px;
+    height: 400px;
+    margin-top: 60px;
+}
+.img5{
+    max-width: 80px;
+}
+.appbtn{
+   background-color: chocolate; 
+   text-decoration: none;
+   color: white;
+   padding: 20px;
+   border-radius: 30px;
+}
+
+.img7{
+    max-width: 70px;
+   position: relative;
+   
+    background-color: #545454;
+   
+    margin: 17px 35px;
+   
+}
+
+
+.gola::after{
+ content: "";
+ position: absolute;
+ width: 120px;
+ height: 120px;
+ background-color: #545454;
+ border-radius: 50%;
+ top: 20px;
+ left: 35px;
+ 
+
+}
+.know{
+    height: auto;
+}
+.rbtn{
+   background-color: chocolate; 
+   text-decoration: none;
+   color: white;
+   padding: 7px 15px 10px 15px;
+   box-sizing: border-box;
+   border-radius: 20px;
+  
+   border: none;
+}
+.rbtn1{
+padding-left: 70px;
+}
+.img8 img{
+    width: 100%;
+    
+}
+.img8{
+    width: 100px;
+    
+}
+
+.social i{
+    font-size: 12px;
+    background-color: chocolate; 
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 50%;
+}
+.search img{
+    width: 80px;
+    height: 80px;
+    background-color:  chocolate;
+    border-radius: 50%;
+
+}
+
+  .move-up {
+      position: relative;
+      animation: moveTextUp 2s ease-in-out forwards;
+    }
+
+    @keyframes moveTextUp {
+      from {
+        top: 0;
+      }
+      to {
+        top: -90px;
+      }
+    }
+    .bag1{
+        background: gray;
+    }
+    .textup{
+        position: absolute;
+        top: -80px;
+        left: 90px;
+       
+
+    }
+    .test{
+        position: relative;
+    }
+
+  
+
+
+   
+
+
+   
+
+
+   
+ 
+
+
